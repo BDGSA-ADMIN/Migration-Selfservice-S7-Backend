@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv tool install:*)",
+      "Bash(specify init:*)",
+      "Bash($env:PYTHONIOENCODING='utf-8')",
+      "Bash(chcp:*)",
+      "Bash(export PYTHONIOENCODING=utf-8:*)",
+      "Bash(PYTHONUTF8=1 PYTHONIOENCODING=utf-8 bash -c:*)",
+      "Bash(git checkout:*)",
+      "Bash(echo:*)"
+    ]
+  }
+}
